@@ -1,0 +1,26 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Super Executive Automation Suite" verbose="1">
+
+    <listeners>
+        <listener class-name="Base.ExtentTestListener"/>
+    </listeners>
+
+    <test name="Super Executive Complete Flow">
+        <classes>
+            <class name="Testcase.AALoginTest"/>
+            <class name="Testcase.ADashBoardsTest"/>
+            <class name="Testcase.BRequestManagementTest"/>
+            <class name="Testcase.CCollectorTest"/>
+            <class name="Testcase.DCollectionCenterTest"/>
+            <class name="Testcase.EPaymentsTest"/>
+            <class name="Testcase.FRedemptionTest"/>
+            <class name="Testcase.GPOSStoreTest"/>
+            <class name="Testcase.HMapViewerTest"/>
+            <class name="Testcase.IGeographicHeatMapTest"/>
+            <class name="Testcase.JReportsTest"/>
+            <class name="Testcase.KUserReportsTest"/>
+            <class name="Testcase.LBusinessModelTest"/>
+        </classes>
+    </test>
+</suite>
